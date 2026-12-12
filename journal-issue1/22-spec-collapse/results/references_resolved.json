@@ -1,0 +1,1804 @@
+[
+ {
+  "key": "steegen",
+  "doi": "10.1177/1745691616658637",
+  "title": "Increasing Transparency Through a Multiverse Analysis",
+  "authors": [
+   [
+    "Steegen",
+    "Sara"
+   ],
+   [
+    "Tuerlinckx",
+    "Francis"
+   ],
+   [
+    "Gelman",
+    "Andrew"
+   ],
+   [
+    "Vanpaemel",
+    "Wolf"
+   ]
+  ],
+  "journal": "Perspectives on Psychological Science",
+  "year": 2016,
+  "volume": "11",
+  "issue": "5",
+  "pages": "702-712",
+  "pmid": "27694465"
+ },
+ {
+  "key": "simonsohn",
+  "doi": "10.1038/s41562-020-0912-z",
+  "title": "Specification curve analysis",
+  "authors": [
+   [
+    "Simonsohn",
+    "Uri"
+   ],
+   [
+    "Simmons",
+    "Joseph P."
+   ],
+   [
+    "Nelson",
+    "Leif D."
+   ]
+  ],
+  "journal": "Nature Human Behaviour",
+  "year": 2020,
+  "volume": "4",
+  "issue": "11",
+  "pages": "1208-1214",
+  "pmid": "32719546"
+ },
+ {
+  "key": "patel",
+  "doi": "10.1016/j.jclinepi.2015.05.029",
+  "title": "Assessment of vibration of effects due to model specification can demonstrate the instability of observational associations",
+  "authors": [
+   [
+    "Patel",
+    "Chirag J."
+   ],
+   [
+    "Burford",
+    "Belinda"
+   ],
+   [
+    "Ioannidis",
+    "John P.A."
+   ]
+  ],
+  "journal": "Journal of Clinical Epidemiology",
+  "year": 2015,
+  "volume": "68",
+  "issue": "9",
+  "pages": "1046-1058",
+  "pmid": "26279400"
+ },
+ {
+  "key": "silberzahn",
+  "doi": "10.1177/2515245917747646",
+  "title": "Many Analysts, One Data Set: Making Transparent How Variations in Analytic Choices Affect Results",
+  "authors": [
+   [
+    "Silberzahn",
+    "R."
+   ],
+   [
+    "Uhlmann",
+    "E. L."
+   ],
+   [
+    "Martin",
+    "D. P."
+   ],
+   [
+    "Anselmi",
+    "P."
+   ],
+   [
+    "Aust",
+    "F."
+   ],
+   [
+    "Awtrey",
+    "E."
+   ],
+   [
+    "Bahn\u00edk",
+    "\u0160."
+   ],
+   [
+    "Bai",
+    "F."
+   ],
+   [
+    "Bannard",
+    "C."
+   ],
+   [
+    "Bonnier",
+    "E."
+   ],
+   [
+    "Carlsson",
+    "R."
+   ],
+   [
+    "Cheung",
+    "F."
+   ],
+   [
+    "Christensen",
+    "G."
+   ],
+   [
+    "Clay",
+    "R."
+   ],
+   [
+    "Craig",
+    "M. A."
+   ],
+   [
+    "Dalla Rosa",
+    "A."
+   ],
+   [
+    "Dam",
+    "L."
+   ],
+   [
+    "Evans",
+    "M. H."
+   ],
+   [
+    "Flores Cervantes",
+    "I."
+   ],
+   [
+    "Fong",
+    "N."
+   ],
+   [
+    "Gamez-Djokic",
+    "M."
+   ],
+   [
+    "Glenz",
+    "A."
+   ],
+   [
+    "Gordon-McKeon",
+    "S."
+   ],
+   [
+    "Heaton",
+    "T. J."
+   ],
+   [
+    "Hederos",
+    "K."
+   ],
+   [
+    "Heene",
+    "M."
+   ],
+   [
+    "Hofelich Mohr",
+    "A. J."
+   ],
+   [
+    "H\u00f6gden",
+    "F."
+   ],
+   [
+    "Hui",
+    "K."
+   ],
+   [
+    "Johannesson",
+    "M."
+   ],
+   [
+    "Kalodimos",
+    "J."
+   ],
+   [
+    "Kaszubowski",
+    "E."
+   ],
+   [
+    "Kennedy",
+    "D. M."
+   ],
+   [
+    "Lei",
+    "R."
+   ],
+   [
+    "Lindsay",
+    "T. A."
+   ],
+   [
+    "Liverani",
+    "S."
+   ],
+   [
+    "Madan",
+    "C. R."
+   ],
+   [
+    "Molden",
+    "D."
+   ],
+   [
+    "Molleman",
+    "E."
+   ],
+   [
+    "Morey",
+    "R. D."
+   ],
+   [
+    "Mulder",
+    "L. B."
+   ],
+   [
+    "Nijstad",
+    "B. R."
+   ],
+   [
+    "Pope",
+    "N. G."
+   ],
+   [
+    "Pope",
+    "B."
+   ],
+   [
+    "Prenoveau",
+    "J. M."
+   ],
+   [
+    "Rink",
+    "F."
+   ],
+   [
+    "Robusto",
+    "E."
+   ],
+   [
+    "Roderique",
+    "H."
+   ],
+   [
+    "Sandberg",
+    "A."
+   ],
+   [
+    "Schl\u00fcter",
+    "E."
+   ],
+   [
+    "Sch\u00f6nbrodt",
+    "F. D."
+   ],
+   [
+    "Sherman",
+    "M. F."
+   ],
+   [
+    "Sommer",
+    "S. A."
+   ],
+   [
+    "Sotak",
+    "K."
+   ],
+   [
+    "Spain",
+    "S."
+   ],
+   [
+    "Sp\u00f6rlein",
+    "C."
+   ],
+   [
+    "Stafford",
+    "T."
+   ],
+   [
+    "Stefanutti",
+    "L."
+   ],
+   [
+    "Tauber",
+    "S."
+   ],
+   [
+    "Ullrich",
+    "J."
+   ],
+   [
+    "Vianello",
+    "M."
+   ],
+   [
+    "Wagenmakers",
+    "E.-J."
+   ],
+   [
+    "Witkowiak",
+    "M."
+   ],
+   [
+    "Yoon",
+    "S."
+   ],
+   [
+    "Nosek",
+    "B. A."
+   ]
+  ],
+  "journal": "Advances in Methods and Practices in Psychological Science",
+  "year": 2018,
+  "volume": "1",
+  "issue": "3",
+  "pages": "337-356",
+  "pmid": null
+ },
+ {
+  "key": "palpacuer",
+  "doi": "10.1186/s12916-019-1409-3",
+  "title": "Vibration of effects from diverse inclusion/exclusion criteria and analytical choices: 9216 different ways to perform an indirect comparison meta-analysis",
+  "authors": [
+   [
+    "Palpacuer",
+    "Cl\u00e9ment"
+   ],
+   [
+    "Hammas",
+    "Karima"
+   ],
+   [
+    "Duprez",
+    "Renan"
+   ],
+   [
+    "Laviolle",
+    "Bruno"
+   ],
+   [
+    "Ioannidis",
+    "John P. A."
+   ],
+   [
+    "Naudet",
+    "Florian"
+   ]
+  ],
+  "journal": "BMC Medicine",
+  "year": 2019,
+  "volume": "17",
+  "issue": "1",
+  "pages": "174",
+  "pmid": "31526369"
+ },
+ {
+  "key": "buckland",
+  "doi": "10.2307/2533961",
+  "title": "Model Selection: An Integral Part of Inference",
+  "authors": [
+   [
+    "Buckland",
+    "S. T."
+   ],
+   [
+    "Burnham",
+    "K. P."
+   ],
+   [
+    "Augustin",
+    "N. H."
+   ]
+  ],
+  "journal": "Biometrics",
+  "year": 1997,
+  "volume": "53",
+  "issue": "2",
+  "pages": "603",
+  "pmid": null
+ },
+ {
+  "key": "hoeting",
+  "doi": "10.1214/ss/1009212519",
+  "title": "Bayesian model averaging: a tutorial (with comments by M. Clyde, David Draper and E. I. George, and a rejoinder by the authors",
+  "authors": [
+   [
+    "Hoeting",
+    "Jennifer A."
+   ],
+   [
+    "Madigan",
+    "David"
+   ],
+   [
+    "Raftery",
+    "Adrian E."
+   ],
+   [
+    "Volinsky",
+    "Chris T."
+   ]
+  ],
+  "journal": "Statistical Science",
+  "year": 1999,
+  "volume": "14",
+  "issue": "4",
+  "pages": "382-417",
+  "pmid": null
+ },
+ {
+  "key": "viechtbauer",
+  "doi": "10.18637/jss.v036.i03",
+  "title": "Conducting Meta-Analyses in\n                    <i>R</i>\n                    with the\n                    <b>metafor</b>\n                    Package",
+  "authors": [
+   [
+    "Viechtbauer",
+    "Wolfgang"
+   ]
+  ],
+  "journal": "Journal of Statistical Software",
+  "year": 2010,
+  "volume": "36",
+  "issue": "3",
+  "pages": null,
+  "pmid": null
+ },
+ {
+  "key": "duval",
+  "doi": "10.1111/j.0006-341X.2000.00455.x",
+  "title": "Trim and Fill: A Simple Funnel\u2010Plot\u2013Based Method of Testing and Adjusting for Publication Bias in Meta\u2010Analysis",
+  "authors": [
+   [
+    "Duval",
+    "Sue"
+   ],
+   [
+    "Tweedie",
+    "Richard"
+   ]
+  ],
+  "journal": "Biometrics",
+  "year": 2000,
+  "volume": "56",
+  "issue": "2",
+  "pages": "455-463",
+  "pmid": "10877304"
+ },
+ {
+  "key": "inthout",
+  "doi": "10.1186/1471-2288-14-25",
+  "title": "The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method",
+  "authors": [
+   [
+    "IntHout",
+    "Joanna"
+   ],
+   [
+    "Ioannidis",
+    "John PA"
+   ],
+   [
+    "Borm",
+    "George F"
+   ]
+  ],
+  "journal": "BMC Medical Research Methodology",
+  "year": 2014,
+  "volume": "14",
+  "issue": "1",
+  "pages": "25",
+  "pmid": "24548571"
+ },
+ {
+  "key": "morris",
+  "doi": "10.1002/sim.8086",
+  "title": "Using simulation studies to evaluate statistical methods",
+  "authors": [
+   [
+    "Morris",
+    "Tim P."
+   ],
+   [
+    "White",
+    "Ian R."
+   ],
+   [
+    "Crowther",
+    "Michael J."
+   ]
+  ],
+  "journal": "Statistics in Medicine",
+  "year": 2019,
+  "volume": "38",
+  "issue": "11",
+  "pages": "2074-2102",
+  "pmid": "30652356"
+ },
+ {
+  "key": "girardi",
+  "doi": "10.1007/s11336-024-09973-6",
+  "title": "Post-selection Inference in Multiverse Analysis (PIMA): An Inferential Framework Based on the Sign Flipping Score Test",
+  "authors": [
+   [
+    "Girardi",
+    "Paolo"
+   ],
+   [
+    "Vesely",
+    "Anna"
+   ],
+   [
+    "Lakens",
+    "Dani\u00ebl"
+   ],
+   [
+    "Alto\u00e8",
+    "Gianmarco"
+   ],
+   [
+    "Pastore",
+    "Massimiliano"
+   ],
+   [
+    "Calcagn\u00ec",
+    "Antonio"
+   ],
+   [
+    "Finos",
+    "Livio"
+   ]
+  ],
+  "journal": "Psychometrika",
+  "year": 2024,
+  "volume": "89",
+  "issue": "2",
+  "pages": "542-568",
+  "pmid": "38664342"
+ },
+ {
+  "key": "hjort",
+  "doi": "10.1198/016214503000000828",
+  "title": "Frequentist Model Average Estimators",
+  "authors": [
+   [
+    "Hjort",
+    "Nils Lid"
+   ],
+   [
+    "Claeskens",
+    "Gerda"
+   ]
+  ],
+  "journal": "Journal of the American Statistical Association",
+  "year": 2003,
+  "volume": "98",
+  "issue": "464",
+  "pages": "879-899",
+  "pmid": null
+ },
+ {
+  "key": "delgiudice",
+  "doi": "10.1177/2515245920954925",
+  "title": "A Traveler\u2019s Guide to the Multiverse: Promises, Pitfalls, and a Framework for the Evaluation of Analytic Decisions",
+  "authors": [
+   [
+    "Del Giudice",
+    "Marco"
+   ],
+   [
+    "Gangestad",
+    "Steven W."
+   ]
+  ],
+  "journal": "Advances in Methods and Practices in Psychological Science",
+  "year": 2021,
+  "volume": "4",
+  "issue": "1",
+  "pages": "2515245920954925",
+  "pmid": null
+ },
+ {
+  "key": "hoffmann",
+  "doi": "10.1098/rsos.201925",
+  "title": "The multiplicity of analysis strategies jeopardizes replicability: lessons learned across disciplines",
+  "authors": [
+   [
+    "Hoffmann",
+    "Sabine"
+   ],
+   [
+    "Sch\u00f6nbrodt",
+    "Felix"
+   ],
+   [
+    "Elsas",
+    "Ralf"
+   ],
+   [
+    "Wilson",
+    "Rory"
+   ],
+   [
+    "Strasser",
+    "Ulrich"
+   ],
+   [
+    "Boulesteix",
+    "Anne-Laure"
+   ]
+  ],
+  "journal": "Royal Society Open Science",
+  "year": 2021,
+  "volume": "8",
+  "issue": "4",
+  "pages": "rsos.201925",
+  "pmid": "33996122"
+ },
+ {
+  "key": "rover",
+  "doi": "10.1186/s12874-015-0091-1",
+  "title": "Hartung-Knapp-Sidik-Jonkman approach and its modification for random-effects meta-analysis with few studies",
+  "authors": [
+   [
+    "R\u00f6ver",
+    "Christian"
+   ],
+   [
+    "Knapp",
+    "Guido"
+   ],
+   [
+    "Friede",
+    "Tim"
+   ]
+  ],
+  "journal": "BMC Medical Research Methodology",
+  "year": 2015,
+  "volume": "15",
+  "issue": "1",
+  "pages": "99",
+  "pmid": "26573817"
+ },
+ {
+  "key": "wagenmakers22",
+  "doi": "10.1038/d41586-022-01332-8",
+  "title": "One statistical analysis must not rule them all",
+  "authors": [
+   [
+    "Wagenmakers",
+    "Eric-Jan"
+   ],
+   [
+    "Sarafoglou",
+    "Alexandra"
+   ],
+   [
+    "Aczel",
+    "Balazs"
+   ]
+  ],
+  "journal": "Nature",
+  "year": 2022,
+  "volume": "605",
+  "issue": "7910",
+  "pages": "423-425",
+  "pmid": "35581494"
+ },
+ {
+  "key": "botvinik",
+  "doi": "10.1038/s41586-020-2314-9",
+  "title": "Variability in the analysis of a single neuroimaging dataset by many teams",
+  "authors": [
+   [
+    "Botvinik-Nezer",
+    "Rotem"
+   ],
+   [
+    "Holzmeister",
+    "Felix"
+   ],
+   [
+    "Camerer",
+    "Colin F."
+   ],
+   [
+    "Dreber",
+    "Anna"
+   ],
+   [
+    "Huber",
+    "Juergen"
+   ],
+   [
+    "Johannesson",
+    "Magnus"
+   ],
+   [
+    "Kirchler",
+    "Michael"
+   ],
+   [
+    "Iwanir",
+    "Roni"
+   ],
+   [
+    "Mumford",
+    "Jeanette A."
+   ],
+   [
+    "Adcock",
+    "R. Alison"
+   ],
+   [
+    "Avesani",
+    "Paolo"
+   ],
+   [
+    "Baczkowski",
+    "Blazej M."
+   ],
+   [
+    "Bajracharya",
+    "Aahana"
+   ],
+   [
+    "Bakst",
+    "Leah"
+   ],
+   [
+    "Ball",
+    "Sheryl"
+   ],
+   [
+    "Barilari",
+    "Marco"
+   ],
+   [
+    "Bault",
+    "Nad\u00e8ge"
+   ],
+   [
+    "Beaton",
+    "Derek"
+   ],
+   [
+    "Beitner",
+    "Julia"
+   ],
+   [
+    "Benoit",
+    "Roland G."
+   ],
+   [
+    "Berkers",
+    "Ruud M. W. J."
+   ],
+   [
+    "Bhanji",
+    "Jamil P."
+   ],
+   [
+    "Biswal",
+    "Bharat B."
+   ],
+   [
+    "Bobadilla-Suarez",
+    "Sebastian"
+   ],
+   [
+    "Bortolini",
+    "Tiago"
+   ],
+   [
+    "Bottenhorn",
+    "Katherine L."
+   ],
+   [
+    "Bowring",
+    "Alexander"
+   ],
+   [
+    "Braem",
+    "Senne"
+   ],
+   [
+    "Brooks",
+    "Hayley R."
+   ],
+   [
+    "Brudner",
+    "Emily G."
+   ],
+   [
+    "Calderon",
+    "Cristian B."
+   ],
+   [
+    "Camilleri",
+    "Julia A."
+   ],
+   [
+    "Castrellon",
+    "Jaime J."
+   ],
+   [
+    "Cecchetti",
+    "Luca"
+   ],
+   [
+    "Cieslik",
+    "Edna C."
+   ],
+   [
+    "Cole",
+    "Zachary J."
+   ],
+   [
+    "Collignon",
+    "Olivier"
+   ],
+   [
+    "Cox",
+    "Robert W."
+   ],
+   [
+    "Cunningham",
+    "William A."
+   ],
+   [
+    "Czoschke",
+    "Stefan"
+   ],
+   [
+    "Dadi",
+    "Kamalaker"
+   ],
+   [
+    "Davis",
+    "Charles P."
+   ],
+   [
+    "Luca",
+    "Alberto De"
+   ],
+   [
+    "Delgado",
+    "Mauricio R."
+   ],
+   [
+    "Demetriou",
+    "Lysia"
+   ],
+   [
+    "Dennison",
+    "Jeffrey B."
+   ],
+   [
+    "Di",
+    "Xin"
+   ],
+   [
+    "Dickie",
+    "Erin W."
+   ],
+   [
+    "Dobryakova",
+    "Ekaterina"
+   ],
+   [
+    "Donnat",
+    "Claire L."
+   ],
+   [
+    "Dukart",
+    "Juergen"
+   ],
+   [
+    "Duncan",
+    "Niall W."
+   ],
+   [
+    "Durnez",
+    "Joke"
+   ],
+   [
+    "Eed",
+    "Amr"
+   ],
+   [
+    "Eickhoff",
+    "Simon B."
+   ],
+   [
+    "Erhart",
+    "Andrew"
+   ],
+   [
+    "Fontanesi",
+    "Laura"
+   ],
+   [
+    "Fricke",
+    "G. Matthew"
+   ],
+   [
+    "Fu",
+    "Shiguang"
+   ],
+   [
+    "Galv\u00e1n",
+    "Adriana"
+   ],
+   [
+    "Gau",
+    "Remi"
+   ],
+   [
+    "Genon",
+    "Sarah"
+   ],
+   [
+    "Glatard",
+    "Tristan"
+   ],
+   [
+    "Glerean",
+    "Enrico"
+   ],
+   [
+    "Goeman",
+    "Jelle J."
+   ],
+   [
+    "Golowin",
+    "Sergej A. E."
+   ],
+   [
+    "Gonz\u00e1lez-Garc\u00eda",
+    "Carlos"
+   ],
+   [
+    "Gorgolewski",
+    "Krzysztof J."
+   ],
+   [
+    "Grady",
+    "Cheryl L."
+   ],
+   [
+    "Green",
+    "Mikella A."
+   ],
+   [
+    "Guassi Moreira",
+    "Jo\u00e3o F."
+   ],
+   [
+    "Guest",
+    "Olivia"
+   ],
+   [
+    "Hakimi",
+    "Shabnam"
+   ],
+   [
+    "Hamilton",
+    "J. Paul"
+   ],
+   [
+    "Hancock",
+    "Roeland"
+   ],
+   [
+    "Handjaras",
+    "Giacomo"
+   ],
+   [
+    "Harry",
+    "Bronson B."
+   ],
+   [
+    "Hawco",
+    "Colin"
+   ],
+   [
+    "Herholz",
+    "Peer"
+   ],
+   [
+    "Herman",
+    "Gabrielle"
+   ],
+   [
+    "Heunis",
+    "Stephan"
+   ],
+   [
+    "Hoffstaedter",
+    "Felix"
+   ],
+   [
+    "Hogeveen",
+    "Jeremy"
+   ],
+   [
+    "Holmes",
+    "Susan"
+   ],
+   [
+    "Hu",
+    "Chuan-Peng"
+   ],
+   [
+    "Huettel",
+    "Scott A."
+   ],
+   [
+    "Hughes",
+    "Matthew E."
+   ],
+   [
+    "Iacovella",
+    "Vittorio"
+   ],
+   [
+    "Iordan",
+    "Alexandru D."
+   ],
+   [
+    "Isager",
+    "Peder M."
+   ],
+   [
+    "Isik",
+    "Ayse I."
+   ],
+   [
+    "Jahn",
+    "Andrew"
+   ],
+   [
+    "Johnson",
+    "Matthew R."
+   ],
+   [
+    "Johnstone",
+    "Tom"
+   ],
+   [
+    "Joseph",
+    "Michael J. E."
+   ],
+   [
+    "Juliano",
+    "Anthony C."
+   ],
+   [
+    "Kable",
+    "Joseph W."
+   ],
+   [
+    "Kassinopoulos",
+    "Michalis"
+   ],
+   [
+    "Koba",
+    "Cemal"
+   ],
+   [
+    "Kong",
+    "Xiang-Zhen"
+   ],
+   [
+    "Koscik",
+    "Timothy R."
+   ],
+   [
+    "Kucukboyaci",
+    "Nuri Erkut"
+   ],
+   [
+    "Kuhl",
+    "Brice A."
+   ],
+   [
+    "Kupek",
+    "Sebastian"
+   ],
+   [
+    "Laird",
+    "Angela R."
+   ],
+   [
+    "Lamm",
+    "Claus"
+   ],
+   [
+    "Langner",
+    "Robert"
+   ],
+   [
+    "Lauharatanahirun",
+    "Nina"
+   ],
+   [
+    "Lee",
+    "Hongmi"
+   ],
+   [
+    "Lee",
+    "Sangil"
+   ],
+   [
+    "Leemans",
+    "Alexander"
+   ],
+   [
+    "Leo",
+    "Andrea"
+   ],
+   [
+    "Lesage",
+    "Elise"
+   ],
+   [
+    "Li",
+    "Flora"
+   ],
+   [
+    "Li",
+    "Monica Y. C."
+   ],
+   [
+    "Lim",
+    "Phui Cheng"
+   ],
+   [
+    "Lintz",
+    "Evan N."
+   ],
+   [
+    "Liphardt",
+    "Schuyler W."
+   ],
+   [
+    "Losecaat Vermeer",
+    "Annabel B."
+   ],
+   [
+    "Love",
+    "Bradley C."
+   ],
+   [
+    "Mack",
+    "Michael L."
+   ],
+   [
+    "Malpica",
+    "Norberto"
+   ],
+   [
+    "Marins",
+    "Theo"
+   ],
+   [
+    "Maumet",
+    "Camille"
+   ],
+   [
+    "McDonald",
+    "Kelsey"
+   ],
+   [
+    "McGuire",
+    "Joseph T."
+   ],
+   [
+    "Melero",
+    "Helena"
+   ],
+   [
+    "M\u00e9ndez Leal",
+    "Adriana S."
+   ],
+   [
+    "Meyer",
+    "Benjamin"
+   ],
+   [
+    "Meyer",
+    "Kristin N."
+   ],
+   [
+    "Mihai",
+    "Glad"
+   ],
+   [
+    "Mitsis",
+    "Georgios D."
+   ],
+   [
+    "Moll",
+    "Jorge"
+   ],
+   [
+    "Nielson",
+    "Dylan M."
+   ],
+   [
+    "Nilsonne",
+    "Gustav"
+   ],
+   [
+    "Notter",
+    "Michael P."
+   ],
+   [
+    "Olivetti",
+    "Emanuele"
+   ],
+   [
+    "Onicas",
+    "Adrian I."
+   ],
+   [
+    "Papale",
+    "Paolo"
+   ],
+   [
+    "Patil",
+    "Kaustubh R."
+   ],
+   [
+    "Peelle",
+    "Jonathan E."
+   ],
+   [
+    "P\u00e9rez",
+    "Alexandre"
+   ],
+   [
+    "Pischedda",
+    "Doris"
+   ],
+   [
+    "Poline",
+    "Jean-Baptiste"
+   ],
+   [
+    "Prystauka",
+    "Yanina"
+   ],
+   [
+    "Ray",
+    "Shruti"
+   ],
+   [
+    "Reuter-Lorenz",
+    "Patricia A."
+   ],
+   [
+    "Reynolds",
+    "Richard C."
+   ],
+   [
+    "Ricciardi",
+    "Emiliano"
+   ],
+   [
+    "Rieck",
+    "Jenny R."
+   ],
+   [
+    "Rodriguez-Thompson",
+    "Anais M."
+   ],
+   [
+    "Romyn",
+    "Anthony"
+   ],
+   [
+    "Salo",
+    "Taylor"
+   ],
+   [
+    "Samanez-Larkin",
+    "Gregory R."
+   ],
+   [
+    "Sanz-Morales",
+    "Emilio"
+   ],
+   [
+    "Schlichting",
+    "Margaret L."
+   ],
+   [
+    "Schultz",
+    "Douglas H."
+   ],
+   [
+    "Shen",
+    "Qiang"
+   ],
+   [
+    "Sheridan",
+    "Margaret A."
+   ],
+   [
+    "Silvers",
+    "Jennifer A."
+   ],
+   [
+    "Skagerlund",
+    "Kenny"
+   ],
+   [
+    "Smith",
+    "Alec"
+   ],
+   [
+    "Smith",
+    "David V."
+   ],
+   [
+    "Sokol-Hessner",
+    "Peter"
+   ],
+   [
+    "Steinkamp",
+    "Simon R."
+   ],
+   [
+    "Tashjian",
+    "Sarah M."
+   ],
+   [
+    "Thirion",
+    "Bertrand"
+   ],
+   [
+    "Thorp",
+    "John N."
+   ],
+   [
+    "Tingh\u00f6g",
+    "Gustav"
+   ],
+   [
+    "Tisdall",
+    "Loreen"
+   ],
+   [
+    "Tompson",
+    "Steven H."
+   ],
+   [
+    "Toro-Serey",
+    "Claudio"
+   ],
+   [
+    "Torre Tresols",
+    "Juan Jesus"
+   ],
+   [
+    "Tozzi",
+    "Leonardo"
+   ],
+   [
+    "Truong",
+    "Vuong"
+   ],
+   [
+    "Turella",
+    "Luca"
+   ],
+   [
+    "van \u2018t Veer",
+    "Anna E."
+   ],
+   [
+    "Verguts",
+    "Tom"
+   ],
+   [
+    "Vettel",
+    "Jean M."
+   ],
+   [
+    "Vijayarajah",
+    "Sagana"
+   ],
+   [
+    "Vo",
+    "Khoi"
+   ],
+   [
+    "Wall",
+    "Matthew B."
+   ],
+   [
+    "Weeda",
+    "Wouter D."
+   ],
+   [
+    "Weis",
+    "Susanne"
+   ],
+   [
+    "White",
+    "David J."
+   ],
+   [
+    "Wisniewski",
+    "David"
+   ],
+   [
+    "Xifra-Porxas",
+    "Alba"
+   ],
+   [
+    "Yearling",
+    "Emily A."
+   ],
+   [
+    "Yoon",
+    "Sangsuk"
+   ],
+   [
+    "Yuan",
+    "Rui"
+   ],
+   [
+    "Yuen",
+    "Kenneth S. L."
+   ],
+   [
+    "Zhang",
+    "Lei"
+   ],
+   [
+    "Zhang",
+    "Xu"
+   ],
+   [
+    "Zosky",
+    "Joshua E."
+   ],
+   [
+    "Nichols",
+    "Thomas E."
+   ],
+   [
+    "Poldrack",
+    "Russell A."
+   ],
+   [
+    "Schonberg",
+    "Tom"
+   ]
+  ],
+  "journal": "Nature",
+  "year": 2020,
+  "volume": "582",
+  "issue": "7810",
+  "pages": "84-88",
+  "pmid": "32483374"
+ },
+ {
+  "key": "hartung",
+  "doi": "10.1002/sim.1009",
+  "title": "A refined method for the meta\u2010analysis of controlled clinical trials with binary outcome",
+  "authors": [
+   [
+    "Hartung",
+    "Joachim"
+   ],
+   [
+    "Knapp",
+    "Guido"
+   ]
+  ],
+  "journal": "Statistics in Medicine",
+  "year": 2001,
+  "volume": "20",
+  "issue": "24",
+  "pages": "3875-3889",
+  "pmid": "11782040"
+ },
+ {
+  "key": "jackson",
+  "doi": "10.1002/sim.7411",
+  "title": "The Hartung\u2010Knapp modification for random\u2010effects meta\u2010analysis: A useful refinement but are there any residual concerns?",
+  "authors": [
+   [
+    "Jackson",
+    "Dan"
+   ],
+   [
+    "Law",
+    "Martin"
+   ],
+   [
+    "R\u00fccker",
+    "Gerta"
+   ],
+   [
+    "Schwarzer",
+    "Guido"
+   ]
+  ],
+  "journal": "Statistics in Medicine",
+  "year": 2017,
+  "volume": "36",
+  "issue": "25",
+  "pages": "3923-3934",
+  "pmid": "28748567"
+ },
+ {
+  "key": "knapp",
+  "doi": "10.1002/sim.1482",
+  "title": "Improved tests for a random effects meta\u2010regression with a single covariate",
+  "authors": [
+   [
+    "Knapp",
+    "Guido"
+   ],
+   [
+    "Hartung",
+    "Joachim"
+   ]
+  ],
+  "journal": "Statistics in Medicine",
+  "year": 2003,
+  "volume": "22",
+  "issue": "17",
+  "pages": "2693-2710",
+  "pmid": "12939780"
+ },
+ {
+  "key": "aczel",
+  "doi": "10.7554/eLife.72185",
+  "title": "Consensus-based guidance for conducting and reporting multi-analyst studies",
+  "authors": [
+   [
+    "Aczel",
+    "Balazs"
+   ],
+   [
+    "Szaszi",
+    "Barnabas"
+   ],
+   [
+    "Nilsonne",
+    "Gustav"
+   ],
+   [
+    "van den Akker",
+    "Olmo R"
+   ],
+   [
+    "Albers",
+    "Casper J"
+   ],
+   [
+    "van Assen",
+    "Marcel ALM"
+   ],
+   [
+    "Bastiaansen",
+    "Jojanneke A"
+   ],
+   [
+    "Benjamin",
+    "Daniel"
+   ],
+   [
+    "Boehm",
+    "Udo"
+   ],
+   [
+    "Botvinik-Nezer",
+    "Rotem"
+   ],
+   [
+    "Bringmann",
+    "Laura F"
+   ],
+   [
+    "Busch",
+    "Niko A"
+   ],
+   [
+    "Caruyer",
+    "Emmanuel"
+   ],
+   [
+    "Cataldo",
+    "Andrea M"
+   ],
+   [
+    "Cowan",
+    "Nelson"
+   ],
+   [
+    "Delios",
+    "Andrew"
+   ],
+   [
+    "van Dongen",
+    "Noah NN"
+   ],
+   [
+    "Donkin",
+    "Chris"
+   ],
+   [
+    "van Doorn",
+    "Johnny B"
+   ],
+   [
+    "Dreber",
+    "Anna"
+   ],
+   [
+    "Dutilh",
+    "Gilles"
+   ],
+   [
+    "Egan",
+    "Gary F"
+   ],
+   [
+    "Gernsbacher",
+    "Morton Ann"
+   ],
+   [
+    "Hoekstra",
+    "Rink"
+   ],
+   [
+    "Hoffmann",
+    "Sabine"
+   ],
+   [
+    "Holzmeister",
+    "Felix"
+   ],
+   [
+    "Huber",
+    "Juergen"
+   ],
+   [
+    "Johannesson",
+    "Magnus"
+   ],
+   [
+    "Jonas",
+    "Kai J"
+   ],
+   [
+    "Kindel",
+    "Alexander T"
+   ],
+   [
+    "Kirchler",
+    "Michael"
+   ],
+   [
+    "Kunkels",
+    "Yoram K"
+   ],
+   [
+    "Lindsay",
+    "D Stephen"
+   ],
+   [
+    "Mangin",
+    "Jean-Francois"
+   ],
+   [
+    "Matzke",
+    "Dora"
+   ],
+   [
+    "Munaf\u00f2",
+    "Marcus R"
+   ],
+   [
+    "Newell",
+    "Ben R"
+   ],
+   [
+    "Nosek",
+    "Brian A"
+   ],
+   [
+    "Poldrack",
+    "Russell A"
+   ],
+   [
+    "van Ravenzwaaij",
+    "Don"
+   ],
+   [
+    "Rieskamp",
+    "J\u00f6rg"
+   ],
+   [
+    "Salganik",
+    "Matthew J"
+   ],
+   [
+    "Sarafoglou",
+    "Alexandra"
+   ],
+   [
+    "Schonberg",
+    "Tom"
+   ],
+   [
+    "Schweinsberg",
+    "Martin"
+   ],
+   [
+    "Shanks",
+    "David"
+   ],
+   [
+    "Silberzahn",
+    "Raphael"
+   ],
+   [
+    "Simons",
+    "Daniel J"
+   ],
+   [
+    "Spellman",
+    "Barbara A"
+   ],
+   [
+    "St-Jean",
+    "Samuel"
+   ],
+   [
+    "Starns",
+    "Jeffrey J"
+   ],
+   [
+    "Uhlmann",
+    "Eric Luis"
+   ],
+   [
+    "Wicherts",
+    "Jelte"
+   ],
+   [
+    "Wagenmakers",
+    "Eric-Jan"
+   ]
+  ],
+  "journal": "eLife",
+  "year": 2021,
+  "volume": "10",
+  "issue": null,
+  "pages": "e72185",
+  "pmid": "34751133"
+ }
+]

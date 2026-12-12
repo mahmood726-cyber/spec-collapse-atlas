@@ -1,0 +1,9 @@
+shared reviews 419; same k 222
+new_dtype   binary              continuous          giv          
+new_measure     OR PETO RD   RR         MD SMD GIV_DIFF GIV_RATIO
+old_scale                                                        
+difference       0    0  0    0          9  14       13         0
+ratio           27    2  2  225         59  32       11        25
+wl verdict agrees (same-k reviews): 217 of 222
+naive_iv verdict agrees (same-k reviews): 214 of 222
+ref_wald verdict agrees (same-k reviews): 210 of 222

@@ -1,0 +1,17 @@
+C:\Projects\journal-issue1\papers\22-spec-collapse\code\analyse_p15.py:104: RuntimeWarning: invalid value encountered in square
+  return np.where(bad, np.nan, y), np.where(bad, np.nan, se ** 2)
+C:\Projects\journal-issue1\papers\22-spec-collapse\code\analyse_p15.py:104: RuntimeWarning: invalid value encountered in square
+  return np.where(bad, np.nan, y), np.where(bad, np.nan, se ** 2)
+C:\Projects\journal-issue1\papers\22-spec-collapse\code\analyse_p15.py:104: RuntimeWarning: invalid value encountered in square
+  return np.where(bad, np.nan, y), np.where(bad, np.nan, se ** 2)
+C:\Projects\journal-issue1\papers\22-spec-collapse\code\analyse_p15.py:104: RuntimeWarning: invalid value encountered in square
+  return np.where(bad, np.nan, y), np.where(bad, np.nan, se ** 2)
+C:\Projects\journal-issue1\papers\22-spec-collapse\code\analyse_p15.py:104: RuntimeWarning: invalid value encountered in square
+  return np.where(bad, np.nan, y), np.where(bad, np.nan, se ** 2)
+C:\Projects\journal-issue1\papers\22-spec-collapse\code\extract.py:74: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  out["eligible"] = out["eligible"].fillna(False).astype(bool)
+files 595 analyses 21288 eligible k>=3 6463 reviews with eligible 463
+
+real	3m23.195s
+user	0m0.030s
+sys	0m0.046s
