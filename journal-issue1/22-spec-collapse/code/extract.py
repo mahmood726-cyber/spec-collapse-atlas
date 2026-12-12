@@ -1,10 +1,10 @@
 """A2: corrected study-level inputs from Pairwise70.
 
 Uses the metaaudit loader after the grouping/data-type fix (loader_p15.py, verbatim copy of
-commit 18a3559) and the effect recomputation of paper 15 (analyse_p15.py, copy).
+commit 18a3559) corrected version) and its effect recomputation (analyse_p15.py).
 Writes (in --work): analyses_all.csv (one row per loaded analysis with eligibility flags) and
 study_effects.csv (ma_id, y, v) for eligible analyses with k >= 3.
-Usage: python extract.py --data C:/Projects/Pairwise70/data --work ../work
+Usage: python extract.py --data <Pairwise70 data folder> --work <output folder outside the paper>
 """
 import argparse, re, sys
 from pathlib import Path

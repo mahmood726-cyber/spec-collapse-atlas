@@ -21,18 +21,19 @@ from .aggregators import (build_weights, naive_concordance, naive_ivre_pool,
                           weighted_likelihood)
 from .engine import enumerate_specs
 
-# Local analysis runner: paths are configurable via env vars (or the corpus_dir
-# argument). The defaults below are this workstation's locations and are NOT
-# shipped into any deployed asset (the dashboard embeds pre-computed results).
+# Local analysis runner: data locations come from environment variables (or the
+# corpus_dir argument). There are no defaults.
 import math
 
 MEANINGFUL_DELTA = math.log(1.1)  # ROPE half-width: a 10% relative effect
-DEFAULT_CORPUS = os.environ.get("SPEC_COLLAPSE_CORPUS", r"C:\Projects\Pairwise70\data")
-FRAGILITY_ATLAS = os.environ.get("FRAGILITY_ATLAS_PATH", r"C:\Projects\fragility-atlas")
+DEFAULT_CORPUS = os.environ.get("SPEC_COLLAPSE_CORPUS", "")
+FRAGILITY_ATLAS = os.environ.get("FRAGILITY_ATLAS_PATH", "")
 
 
 def _get_loader():
     """Import fragility-atlas's load_review, failing closed with a clear message."""
+    if not FRAGILITY_ATLAS:
+        raise RuntimeError("Set FRAGILITY_ATLAS_PATH to the fragility-atlas project folder.")
     if FRAGILITY_ATLAS not in sys.path:
         sys.path.insert(0, FRAGILITY_ATLAS)
     try:
@@ -47,6 +48,8 @@ def _get_loader():
 
 
 def run_corpus(corpus_dir=DEFAULT_CORPUS, limit=None, cl=0.95):
+    if not corpus_dir:
+        raise RuntimeError("Set SPEC_COLLAPSE_CORPUS to the Pairwise70 data folder.")
     load_review = _get_loader()
     files = sorted(glob.glob(os.path.join(corpus_dir, "CD*.rda")))
     if limit:
@@ -106,6 +109,8 @@ def run_corpus_sensitivity(corpus_dir=DEFAULT_CORPUS, limit=None, cl=0.95,
                            schemes=SCHEMES):
     """False-robustness rate (IV-RE robust -> corrected fragile) under each
     weighting scheme. Enumerates each review once; aggregates several ways."""
+    if not corpus_dir:
+        raise RuntimeError("Set SPEC_COLLAPSE_CORPUS to the Pairwise70 data folder.")
     load_review = _get_loader()
     files = sorted(glob.glob(os.path.join(corpus_dir, "CD*.rda")))
     if limit:

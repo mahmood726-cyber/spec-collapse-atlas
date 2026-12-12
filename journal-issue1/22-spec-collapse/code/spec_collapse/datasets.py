@@ -1,6 +1,6 @@
 """Built-in meta-analytic datasets (yi, vi pairs).
 
-Lifted verbatim from MultiverseMA (C:\\Projects\\MultiverseMA\\multiverse-ma.html,
+Lifted verbatim from MultiverseMA (multiverse-ma.html,
 BUILT_IN_DATASETS) so the spec-collapse prototype operates on exactly the same
 numbers the existing engine ships. yi = effect size (log-RR or log-OR), vi =
 within-study variance.

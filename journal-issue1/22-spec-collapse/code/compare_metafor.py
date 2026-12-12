@@ -5,7 +5,10 @@ import numpy as np, pandas as pd
 HERE = Path(__file__).resolve().parent; sys.path.insert(0, str(HERE)); sys.dont_write_bytecode = True
 from spec_collapse import engine
 from scipy import stats
-W = HERE.parent / "work"; R = HERE.parent / "results"
+import os
+if not os.path.isdir(os.environ.get("SPEC_COLLAPSE_WORK", "")):
+    sys.exit("Set SPEC_COLLAPSE_WORK to the folder written by extract.py --work (study-level data are not distributed).")
+W = Path(os.environ["SPEC_COLLAPSE_WORK"]); R = HERE.parent / "results"
 ref = pd.read_csv(R / "metafor_reference.csv")
 st = pd.read_csv(W / "study_effects.csv")
 import importlib

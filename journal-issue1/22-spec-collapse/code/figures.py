@@ -12,7 +12,7 @@ plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.righ
 COL = {"ref_wald": "#0072B2", "ref_hksj": "#56B4E9", "median_spec": "#009E73", "naive_iv": "#D55E00",
        "sdma": "#CC79A7", "wl": "#000000", "pct50": "#E69F00", "pct95": "#999999", "any_sig": "#F0E442"}
 NAME = {"ref_wald": "Reference (REML, Wald)", "ref_hksj": "Reference (REML, HKSJ floor)", "median_spec": "Median limits",
-        "naive_iv": "Inverse-variance pool", "sdma": "Single-dataset MA", "wl": "Weighted likelihood",
+        "naive_iv": "Inverse-variance pool", "sdma": "Single-dataset MA", "wl": "Mixture interval",
         "pct50": ">= 50% significant", "pct95": ">= 95% significant", "any_sig": "Any significant"}
 
 # ---- Figure 1: corpus
@@ -68,6 +68,8 @@ rr = ["ref_wald", "ref_hksj", "median_spec", "sdma", "wl", "naive_iv", "pct50", 
 for ax, sc, nm in zip(axs, ["S1", "S2", "S3"], ["Clean", "Outliers", "Selective reporting"]):
     panel_lines(ax, sc, 0.0, 0.02, "excl0", rr, 1000)
     ax.axhline(0.05, color="grey", lw=0.8); ax.set_title(nm); ax.set_xlabel("Studies (k)"); ax.set_ylim(0, 1.02)
-axs[0].set_ylabel(r"Called robust when true mean = 0 ($\tau^2$ = 0.02)"); axs[0].legend(fontsize=6, frameon=False, loc="upper left")
-fig.tight_layout(); fig.savefig(F / "fig4_type1_scenarios.png", dpi=300); plt.close(fig)
+axs[0].set_ylabel("Called robust when true mean = 0\n" + r"($\tau^2$ = 0.02)")
+h, l = axs[0].get_legend_handles_labels()
+fig.set_size_inches(7.2, 3.8); fig.tight_layout(rect=(0, 0.2, 1, 1))
+fig.legend(h, l, fontsize=6.5, frameon=False, loc="lower center", ncol=3); fig.savefig(F / "fig4_type1_scenarios.png", dpi=300); plt.close(fig)
 print("figures written")

@@ -16,7 +16,16 @@ from spec_collapse import engine
 from spec_collapse.engine import enumerate_specs
 from rules import all_rules
 
-RES = HERE.parent / "results"; WORK = HERE.parent / "work"
+RES = HERE.parent / "results"
+
+
+def need(var, what):
+    v = os.environ.get(var)
+    if not v or not os.path.isdir(v):
+        raise SystemExit(f"Set {var} to {what}. No default is provided and study-level data are not distributed.")
+    return v
+
+
 BONF_CL = 1 - 0.05 / 36
 
 
@@ -45,9 +54,10 @@ def done_ids(path):
 
 
 def tasks_old():
-    sys.path.insert(0, os.environ.get("FRAGILITY_ATLAS_PATH", r"C:\Projects\fragility-atlas"))
+    sys.path.insert(0, need("FRAGILITY_ATLAS_PATH", "the fragility-atlas project folder"))
     from src.loader import load_review
-    for f in sorted(glob.glob(r"C:\Projects\Pairwise70\data\CD*.rda")):
+    corpus = need("SPEC_COLLAPSE_CORPUS", "the folder holding the Pairwise70 CD*.rda files")
+    for f in sorted(glob.glob(os.path.join(corpus, "CD*.rda"))):
         try:
             r = load_review(f)
         except Exception:
@@ -59,6 +69,7 @@ def tasks_old():
 
 
 def tasks_new(mode):
+    WORK = Path(need("SPEC_COLLAPSE_WORK", "the folder written by extract.py --work"))
     a = pd.read_csv(WORK / "analyses_all.csv"); e = a[a.eligible].copy()
     if mode != "all":
         e = e.sort_values(["review", "k", "group", "number"], ascending=[True, False, True, True])

@@ -5,7 +5,7 @@ Nothing here is peer reviewed or accepted. All drafting and review so far was by
 "[OWNER TO CONFIRM]" marks facts only the owner can supply. Cochrane study-level data are never included.
 
 ## 22-spec-collapse
-- **Status:** REVIEWED (AI), not gate-passed
-- **Done:** Short methods note. Comparator straw-man noted: fair comparators narrow the gap a lot.
-- **Open:** Human re-run; abstract too long; arXiv:2511.17064 is by Bartos and colleagues (not Wagenmakers).
+- **Status:** REVISED 12 Dec; AI review: minor revision, no blocking items
+- **Done:** Retitled; the interval renamed to what it is (a mixture); unsupported claims corrected; prior work cited; 77 checks, 0 mismatches.
+- **Open:** Owner facts; Pairwise70 terms of use; a human re-run; archive with DOI.
 

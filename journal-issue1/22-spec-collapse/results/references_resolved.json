@@ -1800,5 +1800,84 @@
   "issue": null,
   "pages": "e72185",
   "pmid": "34751133"
+ },
+ {
+  "key": "pietschnig",
+  "doi": "10.1098/rsos.211621",
+  "title": "Of differing methods, disputed estimates and discordant interpretations: the meta-analytical multiverse of brain volume and IQ associations",
+  "authors": [
+   [
+    "Pietschnig",
+    "Jakob"
+   ],
+   [
+    "Gerdesmann",
+    "Daniel"
+   ],
+   [
+    "Zeiler",
+    "Michael"
+   ],
+   [
+    "Voracek",
+    "Martin"
+   ]
+  ],
+  "journal": "Royal Society Open Science",
+  "year": 2022,
+  "volume": "9",
+  "issue": "5",
+  "pages": "211621",
+  "pmid": "35573038"
+ },
+ {
+  "key": "duerlinger",
+  "doi": "10.1371/journal.pone.0262699",
+  "title": "Meta-analyzing intelligence and religiosity associations: Evidence from the multiverse",
+  "authors": [
+   [
+    "D\u00fcrlinger",
+    "Florian"
+   ],
+   [
+    "Pietschnig",
+    "Jakob"
+   ]
+  ],
+  "journal": "PLOS ONE",
+  "year": 2022,
+  "volume": "17",
+  "issue": "2",
+  "pages": "e0262699",
+  "pmid": "35148316"
+ },
+ {
+  "key": "vilsmeier",
+  "doi": "10.7717/peerj.15623",
+  "title": "The fraternal birth-order effect as a statistical artefact: convergent evidence from probability calculus, simulated data, and multiverse meta-analysis",
+  "authors": [
+   [
+    "Vilsmeier",
+    "Johannes K."
+   ],
+   [
+    "Kossmeier",
+    "Michael"
+   ],
+   [
+    "Voracek",
+    "Martin"
+   ],
+   [
+    "Tran",
+    "Ulrich S."
+   ]
+  ],
+  "journal": "PeerJ",
+  "year": 2023,
+  "volume": "11",
+  "issue": null,
+  "pages": "e15623",
+  "pmid": "37609443"
  }
 ]

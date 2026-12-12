@@ -6,6 +6,7 @@ HERE = Path(__file__).resolve().parent
 R = HERE.parent / "results"
 sys.path.insert(0, str(HERE)); sys.dont_write_bytecode = True
 from rules import LABELS
+LABELS = {**LABELS, "wl": "Mixture interval"}  # display name; rules.py is left as hashed
 
 
 def md(head, rows):
@@ -28,7 +29,7 @@ for r in order:
         row.append(f"{int(t.robust_n):,} ({t.pct:.1f})")
     rows.append(row)
 ns = ["n"] + [f"{int(tabs[m].n.iloc[0]):,}" for m, _ in runs]
-T["T1"] = ("**Table 1.** Reviews or analyses called robust, n (%), by rule and input. Rules 1-2 and 8-10 give an interval; "
+T["T1"] = ("**Table 1.** Reviews or analyses called robust, n (%), by rule and input. Rules 1-3 and 8-10 give an interval; "
            "\"robust\" means the 95% interval excludes zero.\n\n"
            + md(["Rule"] + [l for _, l in runs], rows + [ns]))
 
@@ -46,9 +47,9 @@ for t2 in [0.0, 0.02, 0.10]:
                     + [f"{c['width']['wl'] / c['width']['ref_hksj']:.2f}"])
 T["T2"] = ("**Table 3.** Coverage (%) of the true mean by a nominal 95% interval, clean scenario (S1), true mean 0, "
            "1,000 replications per row (Monte Carlo SE about 0.7 points at 95%). Last column: mean width of the "
-           "weighted-likelihood interval divided by that of the reference-HKSJ interval.\n\n"
-           + md(["tau2", "k", "Ref Wald", "Ref HKSJ", "Median limits", "Single-dataset", "Weighted likelihood",
-                 "IV pool", "Width WL/HKSJ"], rows))
+           "mixture interval divided by that of the reference-HKSJ interval.\n\n"
+           + md(["tau2", "k", "Ref Wald", "Ref HKSJ", "Median limits", "Single-dataset", "Mixture interval",
+                 "IV pool", "Width mixture/HKSJ"], rows))
 
 # Table 3: scenarios at tau2 = 0.02, k = 10 and 40: coverage and rate excluding zero (mu=0), power (mu=0.2)
 rows = []

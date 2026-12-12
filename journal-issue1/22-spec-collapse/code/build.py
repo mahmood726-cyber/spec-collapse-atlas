@@ -1,5 +1,5 @@
 """Fill tables, figures and references into manuscript_source.md; write manuscript.md and manuscript.docx.
-docx writer adapted from paper 15's build.py."""
+docx writer (adapted)."""
 from __future__ import annotations
 import json, re, sys
 from pathlib import Path
@@ -12,10 +12,32 @@ ROOT = Path(__file__).resolve().parent.parent
 R = ROOT / "results"
 T = json.loads((R / "tables_md.json").read_text(encoding="utf-8"))
 REFS = {r["key"]: r for r in json.loads((R / "references_resolved.json").read_text(encoding="utf-8"))}
-# numbering: 1 steegen 2 simonsohn 3 patel 4 palpacuer 5 silberzahn 6 botvinik 7 wagenmakers 8 bartos 9 girardi
-# 10 hoffmann 11 delgiudice 12 aczel 13 handbook 14 buckland 15 hjort 16 hoeting 17 viechtbauer 18 duval 19 rover 20 knapp 21 morris
-ORDER = ["steegen", "simonsohn", "patel", "palpacuer", "silberzahn", "botvinik", "wagenmakers22", "BARTOS", "girardi",
-         "hoffmann", "delgiudice", "aczel", "HANDBOOK", "buckland", "hjort", "hoeting", "viechtbauer", "duval", "rover", "knapp", "morris"]
+# Citations are written [@key,@key] in the source and numbered by order of first citation.
+def number_citations(md):
+    order = []
+
+    def rep(m):
+        nums = []
+        for k in re.findall(r"@(\w+)", m.group(0)):
+            if k not in order:
+                order.append(k)
+            nums.append(order.index(k) + 1)
+        nums.sort()
+        out, i = [], 0
+        while i < len(nums):
+            j = i
+            while j + 1 < len(nums) and nums[j + 1] == nums[j] + 1:
+                j += 1
+            if j - i >= 2:
+                out.append(f"{nums[i]}-{nums[j]}")
+            else:
+                out += [str(n) for n in nums[i:j + 1]]
+            i = j + 1
+        return "[" + ",".join(out) + "]"
+
+    md = re.sub(r"\[@\w+(?:,@\w+)*\]", rep, md)
+    assert len(order) == 24, f"expected 24 cited references, got {len(order)}"
+    return md, order
 
 
 def fmt_authors(auth):
@@ -38,6 +60,8 @@ def one_ref(k):
                 "Section 10.14 read 9 December 2026.")
     r = REFS[k]
     title = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", r["title"])).strip().rstrip(".")
+    if title.count("(") > title.count(")"):
+        title += ")"
     loc = f"{r['year']}"
     if r.get("volume"):
         loc += f";{r['volume']}"
@@ -51,23 +75,23 @@ def one_ref(k):
     return s
 
 
-def refs_md():
-    return "\n".join(f"{i}. {one_ref(k)}" for i, k in enumerate(ORDER, 1))
+def refs_md(order):
+    return "\n".join(f"{i}. {one_ref(k)}" for i, k in enumerate(order, 1))
 
 
 FIGS = [
     ("fig1_corpus_rules.png", "Figure 1",
      "Percentage of Cochrane reviews called robust by each of ten rules, with corrected inputs (blue circles, 95% intervals from resampling reviews, n = 463) and with the shipped loader (orange open diamonds, n = 473).",
-     "Dot plot, one row per rule. Inverse-variance pooling is far to the right at about 89 per cent. Any specification significant is about 65, the reference REML Wald analysis and the single-dataset method about 53, at least half of specifications significant about 50, the median limits about 48, Bonferroni any about 46, the reference with a Hartung-Knapp interval about 42, the weighted-likelihood interval about 38, and at least 95 per cent of specifications significant about 31. Shipped-loader values lie a few points to the left of the corrected values except for inverse-variance pooling, where they coincide."),
+     "Dot plot, one row per rule. Inverse-variance pooling is far to the right at about 89 per cent. Any specification significant is about 65, the reference REML Wald analysis and the single-dataset method about 53, at least half of specifications significant about 50, the median limits about 48, Bonferroni any about 46, the reference with a Hartung-Knapp interval about 42, the mixture interval about 38, and at least 95 per cent of specifications significant about 31. Shipped-loader values lie a few points to the left of the corrected values except for inverse-variance pooling, where they coincide."),
     ("fig2_coverage_clean.png", "Figure 2",
      "Coverage of the true mean by nominal 95% intervals in the clean scenario (true mean 0), by number of studies, for three values of the between-study variance. The grey band is plus or minus 1.96 Monte Carlo standard errors around 0.95 (1,000 replications).",
-     "Three panels with six lines. Inverse-variance pooling lies between about 0.18 and 0.46 in every panel. The weighted-likelihood and reference Hartung-Knapp lines are close to each other, near 1.0 at three studies and about 0.94 to 0.97 from ten studies. The reference Wald and single-dataset lines are lower, with the single-dataset line falling to about 0.78 at five studies when the variance is 0.10."),
+     "Three panels with six lines. Inverse-variance pooling lies between about 0.18 and 0.46 in every panel. The mixture-interval and reference Hartung-Knapp lines are close to each other, near 1.0 at three studies and about 0.94 to 0.97 from ten studies. The reference Wald and single-dataset lines are lower, with the single-dataset line falling to about 0.78 at five studies when the variance is 0.10."),
     ("fig3_coverage_scenarios.png", "Figure 3",
      "Coverage of the true mean (between-study variance 0.02, true mean 0) in the clean, outlier and selective-reporting scenarios, by number of studies.",
-     "Three panels. In the clean panel all methods except inverse-variance pooling are between 0.9 and 1. In the outlier and selective-reporting panels all lines fall as the number of studies rises; at 40 studies the weighted-likelihood line is at about 0.81 and 0.84 and the reference Hartung-Knapp line at about 0.76 and 0.86. Inverse-variance pooling stays below 0.4 throughout."),
+     "Three panels. In the clean panel all methods except inverse-variance pooling are between 0.9 and 1. In the outlier and selective-reporting panels all lines fall as the number of studies rises; at 40 studies the mixture-interval line is at about 0.81 and 0.84 and the reference Hartung-Knapp line at about 0.76 and 0.86. Inverse-variance pooling stays below 0.4 throughout."),
     ("fig4_type1_scenarios.png", "Figure 4",
      "Proportion of runs called robust when the true mean is 0 (between-study variance 0.02), by number of studies and scenario, for the interval rules and the three counting rules. The grey line is 0.05.",
-     "Three panels. Inverse-variance pooling is at 0.6 to 0.9 in all. Any specification significant is at 0.1 to 0.8. The weighted-likelihood, reference Hartung-Knapp and 95 per cent rules stay near or below 0.05 in the clean panel and rise with the number of studies in the outlier and selective-reporting panels, the 95 per cent rule least."),
+     "Three panels. Inverse-variance pooling is at 0.6 to 0.9 in all. Any specification significant is at 0.1 to 0.8. The mixture-interval, reference Hartung-Knapp and 95 per cent rules stay near or below 0.05 in the clean panel and rise with the number of studies in the outlier and selective-reporting panels, the 95 per cent rule least."),
 ]
 
 
@@ -154,7 +178,8 @@ def main():
         md = md.replace("{{%s}}" % k, v)
     for name, num, legend, alt in FIGS:
         md = md.replace(f"![{num}](figures/{name})", f"![{alt}](figures/{name})\n\n**{num}.** {legend}")
-    md = md.replace("## Figure legends and alt text\n\n{{FIGURES}}\n\n", "").replace("{{REFS}}", refs_md())
+    md, order = number_citations(md)
+    md = md.replace("## Figure legends and alt text\n\n{{FIGURES}}\n\n", "").replace("{{REFS}}", refs_md(order))
     assert "{{" not in md
     (ROOT / "manuscript.md").write_text(md, encoding="utf-8", newline="\n")
     docx(md)
