@@ -1,0 +1,11 @@
+0 done; 10 to run
+cell 2 S1 0.0 10
+cell 1 S1 0.0 5
+cell 6 S1 0.02 5
+cell 3 S1 0.0 20
+cell 7 S1 0.02 10
+cell 8 S1 0.02 20
+cell 11 S1 0.1 5
+cell 12 S1 0.1 10
+cell 13 S1 0.1 20
+cell 39 S2 0.02 40

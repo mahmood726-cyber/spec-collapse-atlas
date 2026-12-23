@@ -1,0 +1,77 @@
+[
+ {
+  "key": "inthout",
+  "doi": "10.1186/1471-2288-14-25",
+  "title": "The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method",
+  "authors": [
+   [
+    "IntHout",
+    "Joanna"
+   ],
+   [
+    "Ioannidis",
+    "John PA"
+   ],
+   [
+    "Borm",
+    "George F"
+   ]
+  ],
+  "journal": "BMC Medical Research Methodology",
+  "year": 2014,
+  "volume": "14",
+  "issue": "1",
+  "pages": "25",
+  "pmid": "24548571"
+ },
+ {
+  "key": "hartung",
+  "doi": "10.1002/sim.1009",
+  "title": "A refined method for the meta\u2010analysis of controlled clinical trials with binary outcome",
+  "authors": [
+   [
+    "Hartung",
+    "Joachim"
+   ],
+   [
+    "Knapp",
+    "Guido"
+   ]
+  ],
+  "journal": "Statistics in Medicine",
+  "year": 2001,
+  "volume": "20",
+  "issue": "24",
+  "pages": "3875-3889",
+  "pmid": "11782040"
+ },
+ {
+  "key": "jackson",
+  "doi": "10.1002/sim.7411",
+  "title": "The Hartung\u2010Knapp modification for random\u2010effects meta\u2010analysis: A useful refinement but are there any residual concerns?",
+  "authors": [
+   [
+    "Jackson",
+    "Dan"
+   ],
+   [
+    "Law",
+    "Martin"
+   ],
+   [
+    "R\u00fccker",
+    "Gerta"
+   ],
+   [
+    "Schwarzer",
+    "Guido"
+   ]
+  ],
+  "journal": "Statistics in Medicine",
+  "year": 2017,
+  "volume": "36",
+  "issue": "25",
+  "pages": "3923-3934",
+  "pmid": "28748567"
+ }
+]

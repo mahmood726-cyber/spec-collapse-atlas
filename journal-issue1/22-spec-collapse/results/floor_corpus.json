@@ -1,0 +1,32 @@
+{
+ "rows_in_nofloor_file": 463,
+ "error_rows": 3,
+ "n_compared": 460,
+ "floor_binds_reference": 276,
+ "rules": {
+  "ref_hksj": {
+   "on": 196,
+   "off": 221,
+   "to_robust": 25,
+   "to_not_robust": 0
+  },
+  "wl": {
+   "on": 174,
+   "off": 192,
+   "to_robust": 18,
+   "to_not_robust": 0
+  },
+  "naive_iv": {
+   "on": 413,
+   "off": 424,
+   "to_robust": 12,
+   "to_not_robust": 1
+  },
+  "pct95": {
+   "on": 144,
+   "off": 163,
+   "to_robust": 19,
+   "to_not_robust": 0
+  }
+ }
+}

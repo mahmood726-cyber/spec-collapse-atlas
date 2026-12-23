@@ -90,7 +90,7 @@ MIT — see `LICENSE`.
 
 This project has journal paper work in [journal-issue1/](journal-issue1/README.md). Read it before starting new analysis or writing. Nothing is peer reviewed or accepted. Status on 16 December 2026:
 
-- `22-spec-collapse`: REVISED 12 Dec; AI review: minor revision, no blocking items
+- `22-spec-collapse`: REVISED 12 Dec; AI review: minor revision, no blocking items; fresh independent AI review 22 Dec: minor revision (fixes applied, not re-reviewed; AI review is not peer review)
 
 Portfolio target: 40 papers at PMC flagship quality.
 <!-- journal-issue1:end -->

@@ -481,31 +481,6 @@
   "pmid": "10877304"
  },
  {
-  "key": "inthout",
-  "doi": "10.1186/1471-2288-14-25",
-  "title": "The Hartung-Knapp-Sidik-Jonkman method for random effects meta-analysis is straightforward and considerably outperforms the standard DerSimonian-Laird method",
-  "authors": [
-   [
-    "IntHout",
-    "Joanna"
-   ],
-   [
-    "Ioannidis",
-    "John PA"
-   ],
-   [
-    "Borm",
-    "George F"
-   ]
-  ],
-  "journal": "BMC Medical Research Methodology",
-  "year": 2014,
-  "volume": "14",
-  "issue": "1",
-  "pages": "25",
-  "pmid": "24548571"
- },
- {
   "key": "morris",
   "doi": "10.1002/sim.8086",
   "title": "Using simulation studies to evaluate statistical methods",
@@ -647,7 +622,7 @@
   "year": 2021,
   "volume": "8",
   "issue": "4",
-  "pages": "rsos.201925",
+  "pages": "201925",
   "pmid": "33996122"
  },
  {
@@ -1502,56 +1477,6 @@
   "pmid": "32483374"
  },
  {
-  "key": "hartung",
-  "doi": "10.1002/sim.1009",
-  "title": "A refined method for the meta\u2010analysis of controlled clinical trials with binary outcome",
-  "authors": [
-   [
-    "Hartung",
-    "Joachim"
-   ],
-   [
-    "Knapp",
-    "Guido"
-   ]
-  ],
-  "journal": "Statistics in Medicine",
-  "year": 2001,
-  "volume": "20",
-  "issue": "24",
-  "pages": "3875-3889",
-  "pmid": "11782040"
- },
- {
-  "key": "jackson",
-  "doi": "10.1002/sim.7411",
-  "title": "The Hartung\u2010Knapp modification for random\u2010effects meta\u2010analysis: A useful refinement but are there any residual concerns?",
-  "authors": [
-   [
-    "Jackson",
-    "Dan"
-   ],
-   [
-    "Law",
-    "Martin"
-   ],
-   [
-    "R\u00fccker",
-    "Gerta"
-   ],
-   [
-    "Schwarzer",
-    "Guido"
-   ]
-  ],
-  "journal": "Statistics in Medicine",
-  "year": 2017,
-  "volume": "36",
-  "issue": "25",
-  "pages": "3923-3934",
-  "pmid": "28748567"
- },
- {
   "key": "knapp",
   "doi": "10.1002/sim.1482",
   "title": "Improved tests for a random effects meta\u2010regression with a single covariate",
@@ -1879,5 +1804,30 @@
   "issue": null,
   "pages": "e15623",
   "pmid": "37609443"
+ },
+ {
+  "key": "lefort",
+  "doi": "10.1162/imag_a_00513",
+  "title": "Statistical inference for same data meta-analysis in neuroimaging multiverse analyzes",
+  "authors": [
+   [
+    "Lefort-Besnard",
+    "Jeremy"
+   ],
+   [
+    "Nichols",
+    "Thomas E."
+   ],
+   [
+    "Maumet",
+    "Camille"
+   ]
+  ],
+  "journal": "Imaging Neuroscience",
+  "year": 2025,
+  "volume": "3",
+  "issue": null,
+  "pages": "imag_a_00513",
+  "pmid": "40800982"
  }
 ]

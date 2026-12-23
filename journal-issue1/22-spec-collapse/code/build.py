@@ -36,7 +36,7 @@ def number_citations(md):
         return "[" + ",".join(out) + "]"
 
     md = re.sub(r"\[@\w+(?:,@\w+)*\]", rep, md)
-    assert len(order) == 24, f"expected 24 cited references, got {len(order)}"
+    assert len(order) == 25, f"expected 25 cited references, got {len(order)}"
     return md, order
 
 
@@ -56,8 +56,8 @@ def one_ref(k):
         return ("Deeks JJ, Higgins JPT, Altman DG, McKenzie JE, Veroniki AA, Simmonds M, on behalf of the Cochrane Statistical "
                 "Methods Group. Chapter 10: Analysing data and undertaking meta-analyses. In: Higgins JPT, Thomas J, Chandler J, "
                 "Cumpston M, Li T, Page MJ, et al., editors. Cochrane Handbook for Systematic Reviews of Interventions, version 6.5.1 "
-                "(page text states an update in November 2026). Cochrane. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10. "
-                "Section 10.14 read 9 December 2026.")
+                "(version as stated on the page). Cochrane. Available from: https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10 "
+                "(accessed 9 December 2026; section 10.14).")
     r = REFS[k]
     title = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", r["title"])).strip().rstrip(".")
     if title.count("(") > title.count(")"):
